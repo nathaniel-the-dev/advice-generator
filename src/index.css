@@ -1,0 +1,44 @@
+@import 'tailwindcss';
+
+@source '/src/**/*.{js,jsx}';
+
+@theme {
+	/* Design tokens (based on starter/style-guide.md) */
+	/* Colors */
+	--color-blue-*: initial;
+	--color-blue-200: hsl(193 38% 86%);
+	--color-blue-600: hsl(217 19% 38%);
+	--color-blue-900: hsl(217 19% 24%);
+	--color-blue-950: hsl(218 23% 16%);
+
+	--color-green-*: initial;
+	--color-green-300: hsl(150 100% 66%);
+
+	/* Typography */
+	--font-sans: 'Manrope', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+	--font-weight-800: 800;
+	--font-size-quote: 28px; /* body copy / quote size from style-guide */
+}
+
+@layer utility {
+	.font-manrope {
+		font-family: var(--font-manrope);
+	}
+}
+
+@layer components {
+	.quote {
+		font-size: var(--font-size-quote);
+		font-weight: var(--font-weight-800);
+	}
+	.attribution {
+		font-size: 11px;
+		text-align: center;
+		position: fixed;
+		inset: auto 0 10px 0;
+		text-align: center;
+	}
+	.attribution a {
+		color: hsl(228, 45%, 44%);
+	}
+}
